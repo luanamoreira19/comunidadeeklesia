@@ -1,0 +1,19 @@
+COMUNIDADE CRISTÃ EKKLESIA — SITE (versão 2)
+
+Como abrir: extraia o ZIP e dê dois cliques em index.html.
+(O botão "Pix copia e cola" só funciona quando o site está publicado na internet;
+ abrindo o arquivo direto no computador, ele copia a chave Pix normal.)
+
+FOTOS DA IGREJA — coloque os arquivos na pasta assets/fotos/ com estes nomes:
+  faixada.jpg     -> foto principal (fachada), aparece no topo do site
+  faixada-2.jpg   -> entrada / outro ângulo da fachada
+  templo.jpg      -> interior do templo
+  culto.jpg       -> momento de culto
+  comunidade.jpg  -> irmãos reunidos
+Dica: use fotos horizontais, com até 1600 px de largura e menos de 400 KB cada.
+Enquanto a foto não existir, o site mostra um espaço reservado com o nome do arquivo.
+
+PIX: chave CNPJ 45.947.374/0001-57. O QR Code (assets/qr-pix.svg) já foi gerado com
+essa chave. TESTE com o app do seu banco antes de divulgar.
+
+Publicar: GitHub Pages, Netlify ou Vercel (site estático).
